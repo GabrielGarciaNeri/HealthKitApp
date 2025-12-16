@@ -1,0 +1,493 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		57D870CB2EF13EE300F016B3 /* HealthKitApp Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 57D870CA2EF13EE300F016B3 /* HealthKitApp Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		57D870EA2EF13F2C00F016B3 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 57D870DE2EF13F2C00F016B3 /* Preview Assets.xcassets */; };
+		57D870EB2EF13F2C00F016B3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 57D870E32EF13F2C00F016B3 /* Assets.xcassets */; };
+		57D870EE2EF13F2C00F016B3 /* DutyCycleManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57D870E02EF13F2C00F016B3 /* DutyCycleManager.swift */; };
+		57D870EF2EF13F2C00F016B3 /* EfficientSensorManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57D870E12EF13F2C00F016B3 /* EfficientSensorManager.swift */; };
+		57D870F02EF13F2C00F016B3 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57D870E62EF13F2C00F016B3 /* ContentView.swift */; };
+		57D870F12EF13F2C00F016B3 /* HealthKitFitnessAppApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57D870E82EF13F2C00F016B3 /* HealthKitFitnessAppApp.swift */; };
+		57D870F22EF13F2C00F016B3 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 57D870DE2EF13F2C00F016B3 /* Preview Assets.xcassets */; };
+		57D870F32EF13F2C00F016B3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 57D870E32EF13F2C00F016B3 /* Assets.xcassets */; };
+		57D870F72EF1402B00F016B3 /* HealthKitFitnessApp-Watch-App-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 57D870F62EF1402B00F016B3 /* HealthKitFitnessApp-Watch-App-Info.plist */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		57D870CC2EF13EE300F016B3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 57D870BE2EF13EE300F016B3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 57D870C92EF13EE300F016B3;
+			remoteInfo = "HealthKitApp Watch App";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		57D870DA2EF13EE400F016B3 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				57D870CB2EF13EE300F016B3 /* HealthKitApp Watch App.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		57D870C42EF13EE300F016B3 /* HealthKitApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HealthKitApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		57D870CA2EF13EE300F016B3 /* HealthKitApp Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "HealthKitApp Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		57D870DE2EF13F2C00F016B3 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		57D870E02EF13F2C00F016B3 /* DutyCycleManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DutyCycleManager.swift; sourceTree = "<group>"; };
+		57D870E12EF13F2C00F016B3 /* EfficientSensorManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EfficientSensorManager.swift; sourceTree = "<group>"; };
+		57D870E32EF13F2C00F016B3 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		57D870E62EF13F2C00F016B3 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		57D870E72EF13F2C00F016B3 /* HealthKitFitnessApp Watch App.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "HealthKitFitnessApp Watch App.entitlements"; sourceTree = "<group>"; };
+		57D870E82EF13F2C00F016B3 /* HealthKitFitnessAppApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthKitFitnessAppApp.swift; sourceTree = "<group>"; };
+		57D870F62EF1402B00F016B3 /* HealthKitFitnessApp-Watch-App-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "HealthKitFitnessApp-Watch-App-Info.plist"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		57D870C72EF13EE300F016B3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		57D870BD2EF13EE300F016B3 = {
+			isa = PBXGroup;
+			children = (
+				57D870E92EF13F2C00F016B3 /* HealthKitFitnessApp Watch App */,
+				57D870C52EF13EE300F016B3 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		57D870C52EF13EE300F016B3 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				57D870C42EF13EE300F016B3 /* HealthKitApp.app */,
+				57D870CA2EF13EE300F016B3 /* HealthKitApp Watch App.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		57D870DF2EF13F2C00F016B3 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				57D870DE2EF13F2C00F016B3 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		57D870E22EF13F2C00F016B3 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				57D870E02EF13F2C00F016B3 /* DutyCycleManager.swift */,
+				57D870E12EF13F2C00F016B3 /* EfficientSensorManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		57D870E92EF13F2C00F016B3 /* HealthKitFitnessApp Watch App */ = {
+			isa = PBXGroup;
+			children = (
+				57D870DF2EF13F2C00F016B3 /* Preview Content */,
+				57D870E22EF13F2C00F016B3 /* Services */,
+				57D870E32EF13F2C00F016B3 /* Assets.xcassets */,
+				57D870E62EF13F2C00F016B3 /* ContentView.swift */,
+				57D870E72EF13F2C00F016B3 /* HealthKitFitnessApp Watch App.entitlements */,
+				57D870E82EF13F2C00F016B3 /* HealthKitFitnessAppApp.swift */,
+				57D870F62EF1402B00F016B3 /* HealthKitFitnessApp-Watch-App-Info.plist */,
+			);
+			path = "HealthKitFitnessApp Watch App";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		57D870C32EF13EE300F016B3 /* HealthKitApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 57D870DB2EF13EE400F016B3 /* Build configuration list for PBXNativeTarget "HealthKitApp" */;
+			buildPhases = (
+				57D870C22EF13EE300F016B3 /* Resources */,
+				57D870DA2EF13EE400F016B3 /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				57D870CD2EF13EE300F016B3 /* PBXTargetDependency */,
+			);
+			name = HealthKitApp;
+			packageProductDependencies = (
+			);
+			productName = HealthKitApp;
+			productReference = 57D870C42EF13EE300F016B3 /* HealthKitApp.app */;
+			productType = "com.apple.product-type.application.watchapp2-container";
+		};
+		57D870C92EF13EE300F016B3 /* HealthKitApp Watch App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 57D870D72EF13EE400F016B3 /* Build configuration list for PBXNativeTarget "HealthKitApp Watch App" */;
+			buildPhases = (
+				57D870C62EF13EE300F016B3 /* Sources */,
+				57D870C72EF13EE300F016B3 /* Frameworks */,
+				57D870C82EF13EE300F016B3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "HealthKitApp Watch App";
+			packageProductDependencies = (
+			);
+			productName = "HealthKitApp Watch App";
+			productReference = 57D870CA2EF13EE300F016B3 /* HealthKitApp Watch App.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		57D870BE2EF13EE300F016B3 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					57D870C32EF13EE300F016B3 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					57D870C92EF13EE300F016B3 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+				};
+			};
+			buildConfigurationList = 57D870C12EF13EE300F016B3 /* Build configuration list for PBXProject "HealthKitApp" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 57D870BD2EF13EE300F016B3;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 57D870C52EF13EE300F016B3 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				57D870C32EF13EE300F016B3 /* HealthKitApp */,
+				57D870C92EF13EE300F016B3 /* HealthKitApp Watch App */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		57D870C22EF13EE300F016B3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				57D870F22EF13F2C00F016B3 /* Preview Assets.xcassets in Resources */,
+				57D870F32EF13F2C00F016B3 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		57D870C82EF13EE300F016B3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				57D870EA2EF13F2C00F016B3 /* Preview Assets.xcassets in Resources */,
+				57D870EB2EF13F2C00F016B3 /* Assets.xcassets in Resources */,
+				57D870F72EF1402B00F016B3 /* HealthKitFitnessApp-Watch-App-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		57D870C62EF13EE300F016B3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				57D870EE2EF13F2C00F016B3 /* DutyCycleManager.swift in Sources */,
+				57D870EF2EF13F2C00F016B3 /* EfficientSensorManager.swift in Sources */,
+				57D870F02EF13F2C00F016B3 /* ContentView.swift in Sources */,
+				57D870F12EF13F2C00F016B3 /* HealthKitFitnessAppApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		57D870CD2EF13EE300F016B3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 57D870C92EF13EE300F016B3 /* HealthKitApp Watch App */;
+			targetProxy = 57D870CC2EF13EE300F016B3 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		57D870D52EF13EE400F016B3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = SX23D6M933;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		57D870D62EF13EE400F016B3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = SX23D6M933;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		57D870D82EF13EE400F016B3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = SX23D6M933;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = HealthKitApp;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKWatchOnly = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.garciaNeri.HealthKitApp.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Debug;
+		};
+		57D870D92EF13EE400F016B3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = SX23D6M933;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = HealthKitApp;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKWatchOnly = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.garciaNeri.HealthKitApp.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Release;
+		};
+		57D870DC2EF13EE400F016B3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = SX23D6M933;
+				INFOPLIST_KEY_CFBundleDisplayName = HealthKitApp;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.garciaNeri.HealthKitApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		57D870DD2EF13EE400F016B3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = SX23D6M933;
+				INFOPLIST_KEY_CFBundleDisplayName = HealthKitApp;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.garciaNeri.HealthKitApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		57D870C12EF13EE300F016B3 /* Build configuration list for PBXProject "HealthKitApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				57D870D52EF13EE400F016B3 /* Debug */,
+				57D870D62EF13EE400F016B3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		57D870D72EF13EE400F016B3 /* Build configuration list for PBXNativeTarget "HealthKitApp Watch App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				57D870D82EF13EE400F016B3 /* Debug */,
+				57D870D92EF13EE400F016B3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		57D870DB2EF13EE400F016B3 /* Build configuration list for PBXNativeTarget "HealthKitApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				57D870DC2EF13EE400F016B3 /* Debug */,
+				57D870DD2EF13EE400F016B3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 57D870BE2EF13EE300F016B3 /* Project object */;
+}
